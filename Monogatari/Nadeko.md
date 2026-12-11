@@ -1,0 +1,58 @@
+Nadeko represents Eve in how they both, innocent individuals, are captivated by a serpent to eat/consume something forbidden.
+
+In Nadeko’s case, however, she is neither innocent and the serpent is none other than herself. She puts up both fronts to attain certain goals - such as remaining a victim.
+
+The serpent is her character externalising a force so she has a reason to get to the forbidden object, so she can stay a victim, she acts as both Eve and the serpent here.
+
+Moreover, she further represents Eve through:
+‘’Then the Lord God said, “See, the humans have become like one of us, knowing good and evil,’’
+
+In more than one tradition, the general view of the verse is that knowing good and evil is experiential - Nadeko remained ‘’good and innocent’’
+until she ate the forbidden object, breaking her victim persona, experiencing evil. This was also the moment she became a god(dess).
+
+It is after this sequence of events that it is shown the serpent was never there, 
+it was something Nadeko conjured up so she could escape the consequences of her actions, 
+which further enforces the idea that she is both Eve, innocent and good, and the serpent, the force that both keeps her innocent and removes that innocence.
+
+
+It is also to be noted that as where eve fell from grace upon eating the ''fruit'', nadeko became a god(dess), which is, as I take it, Nisio subverting the story initially. 
+As where eve became more conscious about herself, nadeko is potrayed as the opposite and instead seen as brushing everything off. 
+But later in koimonogatari we see this is only the case as Nadeko feels that is the way she can like herself:
+
+<img width="429" height="135" alt="image" src="https://github.com/user-attachments/assets/0f6be1de-02eb-4b4d-888a-01ca54f28201" /> 
+
+Which brings me to my next section:
+
+<img width="420" height="56" alt="image" src="https://github.com/user-attachments/assets/c00653af-a613-4207-a6b8-93a86e084cb4" />
+
+Nadeko states it is as a god to listen to others, which is connected to araragi's statement of his intensity as a human lowering when he makes friends. 
+She distances herself from human nature to further enclose herself in the loop of being able to like herself,
+and yet, as a foil to araragi, it is araragi that feels most human when he helps others. 
+
+
+
+
+Kaiki is of the idea that a fake deliberately acting real is of more value, 
+which is I'd say connected to how nadeko chose to act as a human in the end despite having become a god and shutting everything that is human out
+
+Nadeko said, ''I'll fall for it'', which aligns that deliberately acting as something you are not to achieve something, 
+in this case, it is pursuing human goals despite the hardship that comes with it,
+with kaiki drawing a parallel to senjougahara refusing the help of a god because she did not want to lose the weight of her problems as that is what makes her human.
+In this case Nadeko is the god that she is counting on to ''remove her problems'', and thus it requires a real deliberate choice to break that cycle. 
+
+Nadeko kept herself, as referenced a few times in this volume, as the ourouboros consuming itself. 
+She hated herself but could only think of herself as everything else was filled with lies and fake, despite also lying to herself, 
+"I have to become someone who can love her own hated self, any kind of self─like a god.' 
+This is in line with the idea nietzsche spoke of, that vocalizing your own feelings distorts how you truly feel. 
+Nadeko wanted to like herself, and in not knowing how to express that, mistakenly lead herself to becoming a god which was completely out of tune with what she really deep down wanted, 
+to become a manga artist, even going so far as to hide this dream in a locked closet. 
+
+Nadeko hates being called ''cute'' because it reminds her that she can not do anything about it, or at least she thinks so as once again the vocalizing of feelings distort them, 
+and so this tracks back to when shinobu criticized her for being cute and nadeko got mad
+
+But that said, with all this taken into consideration, it is ultimately nadeko making a deliberate choice to fall for kaiki's speech on what it means to be human, 
+and going after your goals, that she becomes human, a fake acting like the real thing in accepting that life is not necessarily 
+about being happy all the time but still breaking the loop with the acceptance of the bad, making her more connected to the real eve in now experiencing the bad
+after blinding herself with her own lies (such as, ''the snake made me do it!'' )
+
+
