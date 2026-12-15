@@ -25,8 +25,8 @@ Which brings me to my next section:
 
 <img width="420" height="56" alt="image" src="https://github.com/user-attachments/assets/c00653af-a613-4207-a6b8-93a86e084cb4" />
 
-Nadeko states it is as a god to listen to others, which is connected to araragi's statement of his intensity as a human lowering when he makes friends. 
-She distances herself from human nature to further enclose herself in the loop of being able to like herself,
+Nadeko states it is as a god to listen to others, which is connected to araragi's statement of his intensity as a human lowering when he makes friends (although, this statement was an excuse because he didnt want to get hurt by others. 
+She distances herself from human nature to further enclose herself in the loop of being able to like herself (like araragi),
 and yet, as a foil to araragi, it is araragi that feels most human when he helps others. 
 
 
@@ -45,10 +45,10 @@ She hated herself but could only think of herself as everything else was filled 
 "I have to become someone who can love her own hated self, any kind of self─like a god.' 
 This is in line with the idea nietzsche spoke of, that vocalizing your own feelings distorts how you truly feel. 
 Nadeko wanted to like herself, and in not knowing how to express that, mistakenly lead herself to becoming a god which was completely out of tune with what she really deep down wanted, 
-to become a manga artist, even going so far as to hide this dream in a locked closet. 
+to become a manga artist, even going so far as to hide this dream in a locked closet. This interpretation is specific to nadeko's twisted feelings as her obsession is mislabeled as love, and her escapeism as godhood
 
 Nadeko hates being called ''cute'' because it reminds her that she can not do anything about it, or at least she thinks so as once again the vocalizing of feelings distort them, 
-and so this tracks back to when shinobu criticized her for being cute and nadeko got mad
+and so this tracks back to when shinobu criticized her for being cute and remaining passive about everything, and nadeko got mad
 
 But that said, with all this taken into consideration, it is ultimately nadeko making a deliberate choice to fall for kaiki's speech on what it means to be human, 
 and going after your goals, that she becomes human, a fake acting like the real thing in accepting that life is not necessarily 
