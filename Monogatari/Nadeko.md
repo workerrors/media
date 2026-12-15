@@ -52,6 +52,6 @@ Nadeko hates being called ''cute'' because it is touching upon her escapism - us
 But that said, with all this taken into consideration, it is ultimately nadeko making a deliberate choice to fall for kaiki's speech on what it means to be human, 
 and going after your goals, that she becomes human, a fake acting like the real thing in accepting that life is not necessarily 
 about being happy all the time but still breaking the loop with the acceptance of the bad, making her more connected to the real eve in now experiencing the bad
-after blinding herself with her own lies (such as, ''the snake made me do it!'' )
+after blinding herself with her own lies (such as, ''the snake made me do it!'' ), or in simpler terms, her road to self-actualization
 
 
