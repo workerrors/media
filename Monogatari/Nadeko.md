@@ -47,8 +47,7 @@ This is in line with the idea nietzsche spoke of, that vocalizing your own feeli
 Nadeko wanted to like herself, and in not knowing how to express that, mistakenly lead herself to becoming a god which was completely out of tune with what she really deep down wanted, 
 to become a manga artist, even going so far as to hide this dream in a locked closet. This interpretation is specific to nadeko's twisted feelings as her obsession is mislabeled as love, and her escapeism as godhood
 
-Nadeko hates being called ''cute'' because it reminds her that she can not do anything about it, or at least she thinks so as once again the vocalizing of feelings distort them, 
-and so this tracks back to when shinobu criticized her for being cute and remaining passive about everything, and nadeko got mad
+Nadeko hates being called ''cute'' because it is touching upon her escapism - using her shy, cute self to get by in life passively. She does not have expectations set on her, nor does she get hurt and so on, if she avoids responsibility and accountability through acting cute. 
 
 But that said, with all this taken into consideration, it is ultimately nadeko making a deliberate choice to fall for kaiki's speech on what it means to be human, 
 and going after your goals, that she becomes human, a fake acting like the real thing in accepting that life is not necessarily 
