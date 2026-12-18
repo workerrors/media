@@ -45,7 +45,7 @@ She hated herself but could only think of herself as everything else was filled 
 "I have to become someone who can love her own hated self, any kind of self─like a god.' 
 This is in line with the idea nietzsche spoke of, that vocalizing your own feelings distorts how you truly feel. 
 Nadeko wanted to like herself, and in not knowing how to express that, mistakenly lead herself to becoming a god which was completely out of tune with what she really deep down wanted, 
-to become a manga artist, even going so far as to hide this dream in a locked closet. This interpretation is specific to nadeko's twisted feelings as her obsession is mislabeled as love, and her escapeism as godhood
+to become a manga artist, even going so far as to hide this dream in a locked closet. This interpretation is specific to nadeko's twisted feelings as her obsession is mislabeled as love, and her escapism as godhood
 
 Nadeko hates being called ''cute'' because it is touching upon her escapism - using her shy, cute self to get by in life passively. She does not have expectations set on her, nor does she get hurt and so on, if she avoids responsibility and accountability through acting cute.  It is to be added that nadeko, obvious by now, is a pathological liar. 
 One more event that highlights this is her attempt to naively be sexy in front of araragi
