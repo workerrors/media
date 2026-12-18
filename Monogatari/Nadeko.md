@@ -27,7 +27,7 @@ Which brings me to my next section:
 
 Nadeko states it is as a god to listen to others, which is connected to araragi's statement of his intensity as a human lowering when he makes friends (although, this statement was an excuse because he didnt want to get hurt by others. 
 She distances herself from human nature to further enclose herself in the loop of being able to like herself (like araragi),
-and yet, as a foil to araragi, it is araragi that feels most human when he helps others. 
+and yet, as a foil to araragi, it is araragi that feels most human when he helps others.) 
 
 
 
